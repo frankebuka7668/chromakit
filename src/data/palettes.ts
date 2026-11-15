@@ -23,7 +23,7 @@ export interface ColorPalette {
   subcopy: string;
   ctaLabel: string;
   secondaryCtaLabel: string;
-  creator: '@bymarcoperez' | '@toolandtea' | '@asongstudio_' | '@vixdesignz';
+  creator: '@bymarcoperez' | '@toolandtea' | '@asongstudio_' | '@vixdesignz' | '@uiuxmanuel';
   category: PaletteCategory;
   posture: 'dark' | 'light';
   storyQuote: string;
@@ -1015,6 +1015,233 @@ export const EXTRACTED_PALETTES: ColorPalette[] = [
         role: 'rare-accent',
         percentage: 0,
         jobDescription: 'Soft sandstone nude for secondary product tiles and ingredient comparison tables.'
+      }
+    ]
+  },
+
+  // --- @uiuxmanuel 4-Color UI Systems ---
+  {
+    id: 'kinetic-aqua-obsidian',
+    name: 'Kinetic Aqua & Obsidian Fitness',
+    brandName: 'PULSE FIT',
+    tagline: 'Shift stubborn fatigue and build measurable endurance.',
+    subcopy: ' guided resistance workouts, real-time calorie telemetry, and adaptive daily training plans.',
+    ctaLabel: 'Start workout',
+    secondaryCtaLabel: 'View daily plan',
+    creator: '@uiuxmanuel',
+    category: 'Consumer & Playful',
+    posture: 'dark',
+    storyQuote: 'Deep midnight obsidian and slate navy establish a focused dark-mode training environment, while pure white surfaces and glacier aqua highlights keep workout telemetry and active session cards crisp and energizing.',
+    sourceMediaPath: '',
+    sourceMediaType: 'image',
+    colors: [
+      {
+        name: 'Midnight Obsidian',
+        hex: '#101422',
+        role: 'background',
+        percentage: 60,
+        jobDescription: 'Primary 60% dark-mode app canvas that frames workout photography and biometric charts.'
+      },
+      {
+        name: 'Pure White',
+        hex: '#FFFFFF',
+        role: 'surface',
+        percentage: 30,
+        jobDescription: '30% high-contrast surface sheets, metric cards, and primary display numerals.'
+      },
+      {
+        name: 'Glacier Aqua',
+        hex: '#A8DCE7',
+        role: 'action',
+        percentage: 10,
+        jobDescription: '10% cool cyan-aqua highlight for active workout banners, profile headers, and primary action triggers.'
+      },
+      {
+        name: 'Slate Navy',
+        hex: '#272B3B',
+        role: 'rare-accent',
+        percentage: 0,
+        jobDescription: 'Secondary elevated dark surface for filter pills, navigation docks, and inactive tabs.'
+      }
+    ]
+  },
+  {
+    id: 'delivr-emerald-carbon',
+    name: 'Delivr Emerald & Carbon Logistics',
+    brandName: 'Delivr.',
+    tagline: 'Stress-free shipping and live courier telemetry.',
+    subcopy: 'Create a shipment in seconds and monitor every checkpoint from pickup to doorstep delivery.',
+    ctaLabel: 'Live tracking',
+    secondaryCtaLabel: 'Create shipment',
+    creator: '@uiuxmanuel',
+    category: 'Tech & SaaS',
+    posture: 'dark',
+    storyQuote: 'Matte carbon and graphite layers separate map views from shipment cards without harsh borders, allowing signal emerald to guide the eye immediately to live transit checkpoints and primary actions.',
+    sourceMediaPath: '',
+    sourceMediaType: 'image',
+    colors: [
+      {
+        name: 'Carbon Matte',
+        hex: '#1D1D1D',
+        role: 'background',
+        percentage: 60,
+        jobDescription: 'Primary 60% dark logistics canvas engineered for low-glare map and route legibility.'
+      },
+      {
+        name: 'Pure White',
+        hex: '#FFFFFF',
+        role: 'surface',
+        percentage: 30,
+        jobDescription: '30% crisp tracking numbers, courier typography, and secondary icon controls.'
+      },
+      {
+        name: 'Signal Emerald',
+        hex: '#25D162',
+        role: 'action',
+        percentage: 10,
+        jobDescription: '10% high-visibility transit green for live route paths, active status pills, and primary start buttons.'
+      },
+      {
+        name: 'Graphite Surface',
+        hex: '#2B2B2B',
+        role: 'rare-accent',
+        percentage: 0,
+        jobDescription: 'Elevated dark container fill for shipment history cards, search bars, and bottom action sheets.'
+      }
+    ]
+  },
+  {
+    id: 'smart-pot-teal-lime',
+    name: 'Smart Pot Botanical Teal & Lime',
+    brandName: 'VERDANT IOT',
+    tagline: 'Revolutionizing indoor plant care with smart telemetry.',
+    subcopy: 'Automated reservoir dosing, soil humidity sensors, and custom photoperiod schedules for every room.',
+    ctaLabel: 'Configure alert',
+    secondaryCtaLabel: 'View all pots',
+    creator: '@uiuxmanuel',
+    category: 'Consumer & Playful',
+    posture: 'dark',
+    storyQuote: 'Deep botanical teal and misty steel blue create a calm, organic hardware backdrop, while chlorophyll lime and meadow green highlight live water-level and sunlight diagnostics.',
+    sourceMediaPath: '',
+    sourceMediaType: 'image',
+    colors: [
+      {
+        name: 'Botanical Teal',
+        hex: '#193940',
+        role: 'background',
+        percentage: 60,
+        jobDescription: 'Primary 60% deep evergreen-teal canvas grounding connected home hardware interfaces.'
+      },
+      {
+        name: 'Misty Steel Blue',
+        hex: '#BAC8D9',
+        role: 'surface',
+        percentage: 30,
+        jobDescription: '30% soft atmospheric blue-grey for secondary surfaces, hardware backdrops, and muted labels.'
+      },
+      {
+        name: 'Chlorophyll Lime',
+        hex: '#9BF272',
+        role: 'action',
+        percentage: 10,
+        jobDescription: '10% luminous botanical lime for primary diagnostic cards, active navigation icons, and alert CTAs.'
+      },
+      {
+        name: 'Meadow Green',
+        hex: '#7ABF5A',
+        role: 'rare-accent',
+        percentage: 0,
+        jobDescription: 'Supporting foliage green for progress rings, sensor badges, and secondary status indicators.'
+      }
+    ]
+  },
+  {
+    id: 'nordic-spruce-alabaster',
+    name: 'Nordic Spruce & Alabaster Furniture',
+    brandName: 'ATELIER NORD',
+    tagline: 'Exquisite architectural furniture combined with everyday functionality.',
+    subcopy: 'Sustainably kiln-dried oak, bouclé upholstery, and modular storage systems crafted for calm living spaces.',
+    ctaLabel: 'Shop collection',
+    secondaryCtaLabel: 'Explore lookbook',
+    creator: '@uiuxmanuel',
+    category: 'Editorial & Luxury',
+    posture: 'light',
+    storyQuote: 'Airy alabaster ice and deep pine ink provide a quiet, gallery-like catalog environment where rich spruce teal and muted sage slate anchor promotional callouts and primary purchase buttons.',
+    sourceMediaPath: '',
+    sourceMediaType: 'image',
+    colors: [
+      {
+        name: 'Alabaster Ice',
+        hex: '#F0F5F7',
+        role: 'background',
+        percentage: 60,
+        jobDescription: 'Primary 60% cool daylight canvas that showcases warm wood tones and upholstery textures.'
+      },
+      {
+        name: 'Deep Pine Ink',
+        hex: '#162623',
+        role: 'surface',
+        percentage: 30,
+        jobDescription: '30% editorial charcoal-pine for sharp serif/sans headlines, price tags, and filter specifications.'
+      },
+      {
+        name: 'Spruce Teal',
+        hex: '#295255',
+        role: 'action',
+        percentage: 10,
+        jobDescription: '10% architectural spruce teal for primary Shop Now buttons and featured promo cards.'
+      },
+      {
+        name: 'Sage Slate',
+        hex: '#577877',
+        role: 'rare-accent',
+        percentage: 0,
+        jobDescription: 'Muted mineral sage for product backdrops, category badges, and secondary UI chrome.'
+      }
+    ]
+  },
+  {
+    id: 'camp-haven-basalt-terracotta',
+    name: 'Camp Haven Basalt, Sandstone & Terracotta',
+    brandName: 'CAMP HAVEN',
+    tagline: 'Gateway to alpine expeditions and all-weather shelter.',
+    subcopy: 'Ultralight ripstop expedition tents, thermal flasks, and stormproof outer shells tested at 4,000 meters.',
+    ctaLabel: 'Explore shelter',
+    secondaryCtaLabel: 'Shop supplies',
+    creator: '@uiuxmanuel',
+    category: 'Consumer & Playful',
+    posture: 'dark',
+    storyQuote: 'Rugged basalt charcoal and warm sandstone bone mirror nocturnal and daylight terrain, while campfire terracotta and alpine sky blue create high-visibility focal points for expedition gear CTAs.',
+    sourceMediaPath: '',
+    sourceMediaType: 'image',
+    colors: [
+      {
+        name: 'Basalt Charcoal',
+        hex: '#272A2D',
+        role: 'background',
+        percentage: 60,
+        jobDescription: 'Primary 60% nocturnal slate-charcoal foundation for hero lookbooks and gear cards.'
+      },
+      {
+        name: 'Sandstone Bone',
+        hex: '#E6E4DC',
+        role: 'surface',
+        percentage: 30,
+        jobDescription: '30% warm topo-map stone surface for lower catalog sections and crisp dark-mode typography.'
+      },
+      {
+        name: 'Campfire Terracotta',
+        hex: '#EB5B38',
+        role: 'action',
+        percentage: 10,
+        jobDescription: '10% high-contrast signal orange-red for headline highlights, metric counters, and primary Explore CTAs.'
+      },
+      {
+        name: 'Alpine Sky Blue',
+        hex: '#347CCB',
+        role: 'rare-accent',
+        percentage: 0,
+        jobDescription: 'Crisp mountain-sky blue for weatherproof rating badges and secondary interactive links.'
       }
     ]
   }

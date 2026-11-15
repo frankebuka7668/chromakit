@@ -613,7 +613,7 @@ export default function App() {
 
                 <div className="flex flex-wrap items-center gap-2">
                   <div className="inline-flex items-center gap-1 rounded-lg bg-[#16161A] p-1 border border-[#F4F1EA]/10">
-                    {['All', '@bymarcoperez', '@toolandtea', '@asongstudio_', '@vixdesignz'].map(
+                    {['All', '@bymarcoperez', '@toolandtea', '@asongstudio_', '@vixdesignz', '@uiuxmanuel'].map(
                       (creator) => (
                         <button
                           key={creator}

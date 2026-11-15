@@ -64,6 +64,11 @@ A curated, growing catalog of color systems:
 | `little-crumb-cafe` | Little Crumb Cafe & Bakery | Industry Systems | light | Oat (`#F3E5AB`) | Toffee Brown (`#4A2511`) | Strawberry Pink (`#E8A598`) | Olive (`#706E2E`) |
 | `atelier-law-firm` | Atelier Corporate & Law Firm | Industry Systems | dark | Deep Teal (`#0D262A`) | Stone (`#DCD9D0`) | Burnt Orange (`#C6631B`) | Slate Blue (`#6A83A4`) |
 | `oriel-skincare` | Oriel Botanical Skincare | Industry Systems | light | Cream (`#F9F3E3`) | Terracotta (`#B36A46`) | Gold (`#CEA243`) | Nude (`#DFBA94`) |
+| `kinetic-aqua-obsidian` | Kinetic Aqua & Obsidian Fitness | Consumer & Playful | dark | Midnight Obsidian (`#101422`) | Pure White (`#FFFFFF`) | Glacier Aqua (`#A8DCE7`) | Slate Navy (`#272B3B`) |
+| `delivr-emerald-carbon` | Delivr Emerald & Carbon Logistics | Tech & SaaS | dark | Carbon Matte (`#1D1D1D`) | Pure White (`#FFFFFF`) | Signal Emerald (`#25D162`) | Graphite Surface (`#2B2B2B`) |
+| `smart-pot-teal-lime` | Smart Pot Botanical Teal & Lime | Consumer & Playful | dark | Botanical Teal (`#193940`) | Misty Steel Blue (`#BAC8D9`) | Chlorophyll Lime (`#9BF272`) | Meadow Green (`#7ABF5A`) |
+| `nordic-spruce-alabaster` | Nordic Spruce & Alabaster Furniture | Editorial & Luxury | light | Alabaster Ice (`#F0F5F7`) | Deep Pine Ink (`#162623`) | Spruce Teal (`#295255`) | Sage Slate (`#577877`) |
+| `camp-haven-basalt-terracotta` | Camp Haven Basalt, Sandstone & Terracotta | Consumer & Playful | dark | Basalt Charcoal (`#272A2D`) | Sandstone Bone (`#E6E4DC`) | Campfire Terracotta (`#EB5B38`) | Alpine Sky Blue (`#347CCB`) |
 
 ## 4. Mandatory 20 Anti-Slop UI Directives
 

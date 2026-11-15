@@ -231,6 +231,41 @@ the cited palette curation itself is not claimed as original work.
 - **Rare Accent**: Nude (`#DFBA94`)
 - **Why It Works**: For skincare, try Terracotta, Nude, Cream, and Gold. (concept via @asongstudio_)
 
+### 25. Kinetic Aqua & Obsidian Fitness (`kinetic-aqua-obsidian`) — *Consumer & Playful*
+- **60% Background**: Midnight Obsidian (`#101422`)
+- **30% Surface / Text**: Pure White (`#FFFFFF`) — Contrast: `18.39:1 (AAA)`
+- **10% Action Accent**: Glacier Aqua (`#A8DCE7`)
+- **Rare Accent**: Slate Navy (`#272B3B`)
+- **Why It Works**: Deep midnight obsidian and slate navy establish a focused dark-mode training environment, while pure white surfaces and glacier aqua highlights keep workout telemetry and active session cards crisp and energizing. (@uiuxmanuel)
+
+### 26. Delivr Emerald & Carbon Logistics (`delivr-emerald-carbon`) — *Tech & SaaS*
+- **60% Background**: Carbon Matte (`#1D1D1D`)
+- **30% Surface / Text**: Pure White (`#FFFFFF`) — Contrast: `16.92:1 (AAA)`
+- **10% Action Accent**: Signal Emerald (`#25D162`)
+- **Rare Accent**: Graphite Surface (`#2B2B2B`)
+- **Why It Works**: Matte carbon and graphite layers separate map views from shipment cards without harsh borders, allowing signal emerald to guide the eye immediately to live transit checkpoints and primary actions. (@uiuxmanuel)
+
+### 27. Smart Pot Botanical Teal & Lime (`smart-pot-teal-lime`) — *Consumer & Playful*
+- **60% Background**: Botanical Teal (`#193940`)
+- **30% Surface / Text**: Misty Steel Blue (`#BAC8D9`) — Contrast: `6.96:1 (AA)`
+- **10% Action Accent**: Chlorophyll Lime (`#9BF272`)
+- **Rare Accent**: Meadow Green (`#7ABF5A`)
+- **Why It Works**: Deep botanical teal and misty steel blue create a calm, organic hardware backdrop, while chlorophyll lime and meadow green highlight live water-level and sunlight diagnostics. (@uiuxmanuel)
+
+### 28. Nordic Spruce & Alabaster Furniture (`nordic-spruce-alabaster`) — *Editorial & Luxury*
+- **60% Background**: Alabaster Ice (`#F0F5F7`)
+- **30% Surface / Text**: Deep Pine Ink (`#162623`) — Contrast: `14.54:1 (AAA)`
+- **10% Action Accent**: Spruce Teal (`#295255`)
+- **Rare Accent**: Sage Slate (`#577877`)
+- **Why It Works**: Airy alabaster ice and deep pine ink provide a quiet, gallery-like catalog environment where rich spruce teal and muted sage slate anchor promotional callouts and primary purchase buttons. (@uiuxmanuel)
+
+### 29. Camp Haven Basalt, Sandstone & Terracotta (`camp-haven-basalt-terracotta`) — *Consumer & Playful*
+- **60% Background**: Basalt Charcoal (`#272A2D`)
+- **30% Surface / Text**: Sandstone Bone (`#E6E4DC`) — Contrast: `11.58:1 (AAA)`
+- **10% Action Accent**: Campfire Terracotta (`#EB5B38`)
+- **Rare Accent**: Alpine Sky Blue (`#347CCB`)
+- **Why It Works**: Rugged basalt charcoal and warm sandstone bone mirror nocturnal and daylight terrain, while campfire terracotta and alpine sky blue create high-visibility focal points for expedition gear CTAs. (@uiuxmanuel)
+
 ---
 
 ## 20 Ways to Unslop AI Designs (@charles.unemployed)

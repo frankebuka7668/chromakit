@@ -572,21 +572,39 @@ export const LiveMockupStage: React.FC<LiveMockupStageProps> = ({
           {template === 'source-media' && (
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center rounded-xl border border-[#F4F1EA]/10 bg-[#16161A] p-5">
               <div className="lg:col-span-5 flex justify-center">
-                {palette.sourceMediaType === 'video' ? (
-                  <video
-                    key={palette.sourceMediaPath}
-                    src={palette.sourceMediaPath}
-                    controls
-                    playsInline
-                    className="max-h-[420px] w-auto rounded-lg border border-[#F4F1EA]/15 bg-black"
-                  />
+                {palette.sourceMediaPath ? (
+                  palette.sourceMediaType === 'video' ? (
+                    <video
+                      key={palette.sourceMediaPath}
+                      src={palette.sourceMediaPath}
+                      controls
+                      playsInline
+                      className="max-h-[420px] w-auto rounded-lg border border-[#F4F1EA]/15 bg-black"
+                    />
+                  ) : (
+                    <img
+                      src={palette.sourceMediaPath}
+                      alt={`${palette.name} reference slide`}
+                      referrerPolicy="no-referrer"
+                      className="max-h-[420px] w-auto rounded-lg border border-[#F4F1EA]/15 object-contain"
+                    />
+                  )
                 ) : (
-                  <img
-                    src={palette.sourceMediaPath}
-                    alt={`${palette.name} reference slide`}
-                    referrerPolicy="no-referrer"
-                    className="max-h-[420px] w-auto rounded-lg border border-[#F4F1EA]/15 object-contain"
-                  />
+                  <div className="w-full rounded-xl border border-[#F4F1EA]/15 bg-[#0E0E10] p-4 grid grid-cols-2 gap-3">
+                    {customColors.map((c) => (
+                      <div
+                        key={c.role + c.hex}
+                        className="h-28 rounded-lg border border-white/10 p-3 flex flex-col justify-between font-mono text-xs"
+                        style={{
+                          backgroundColor: c.hex,
+                          color: getReadableTextColor(c.hex)
+                        }}
+                      >
+                        <span className="font-semibold">{c.name}</span>
+                        <span className="text-sm font-bold tabular-nums">{c.hex}</span>
+                      </div>
+                    ))}
+                  </div>
                 )}
               </div>
               <div className="lg:col-span-7 space-y-4">

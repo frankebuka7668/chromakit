@@ -134,4 +134,35 @@
   --color-oriel-skincare-surface: #B36A46;
   --color-oriel-skincare-action: #CEA243;
   --color-oriel-skincare-rare: #DFBA94;
+
+  /* Kinetic Aqua & Obsidian Fitness (PULSE FIT) */
+  --color-kinetic-aqua-obsidian-bg: #101422;
+  --color-kinetic-aqua-obsidian-surface: #FFFFFF;
+  --color-kinetic-aqua-obsidian-action: #A8DCE7;
+  --color-kinetic-aqua-obsidian-rare: #272B3B;
+
+  /* Delivr Emerald & Carbon Logistics (Delivr.) */
+  --color-delivr-emerald-carbon-bg: #1D1D1D;
+  --color-delivr-emerald-carbon-surface: #FFFFFF;
+  --color-delivr-emerald-carbon-action: #25D162;
+  --color-delivr-emerald-carbon-rare: #2B2B2B;
+
+  /* Smart Pot Botanical Teal & Lime (VERDANT IOT) */
+  --color-smart-pot-teal-lime-bg: #193940;
+  --color-smart-pot-teal-lime-surface: #BAC8D9;
+  --color-smart-pot-teal-lime-action: #9BF272;
+  --color-smart-pot-teal-lime-rare: #7ABF5A;
+
+  /* Nordic Spruce & Alabaster Furniture (ATELIER NORD) */
+  --color-nordic-spruce-alabaster-bg: #F0F5F7;
+  --color-nordic-spruce-alabaster-surface: #162623;
+  --color-nordic-spruce-alabaster-action: #295255;
+  --color-nordic-spruce-alabaster-rare: #577877;
+
+  /* Camp Haven Basalt, Sandstone & Terracotta (CAMP HAVEN) */
+  --color-camp-haven-basalt-terracotta-bg: #272A2D;
+  --color-camp-haven-basalt-terracotta-surface: #E6E4DC;
+  --color-camp-haven-basalt-terracotta-action: #EB5B38;
+  --color-camp-haven-basalt-terracotta-rare: #347CCB;
 }
+
